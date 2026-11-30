@@ -7,12 +7,12 @@
 **One file for all 3 apps.**
 
 **YouTube title:**
-Sam vs Bot: The Leftover Screw 🔩
+Sam vs Bot: Robot Builds IKEA Wardrobe in 0.9 Seconds 🔩
 
 **YouTube description:**
 100 pieces, one Allen key, zero chance. Sam asked his robot for help. Watch till the end.
 
-The real part: in a 2018 lab test, two real robot arms took over 20 minutes to assemble one IKEA chair.
+The real part: in a 2018 lab test, two industrial robot arms needed over 20 minutes (planning + building) to assemble one IKEA chair frame.
 Source: Suarez-Ruiz F., Zhou X., Pham Q.-C., "Can robots assemble an IKEA chair?", Science Robotics 3(17), eaat6385, 2018 (doi.org/10.1126/scirobotics.aat6385)
 
 Send this to whoever builds your furniture.
