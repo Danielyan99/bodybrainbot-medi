@@ -3,7 +3,7 @@ title Body Brain Bot - FINAL render (Two Bosses reel)
 cd /d "%~dp0"
 echo Getting the newest kit.zip (14 MB)... & powershell -NoProfile -Command "try { Invoke-WebRequest -UseBasicParsing -Uri ('https://raw.githubusercontent.com/Danielyan99/bodybrainbot-medi/claude/project-thread-uzab2f/skits/2026-12-03-two-bosses/kit.zip?v=' + (Get-Random)) -OutFile '%~dp0kit.zip' } catch { Write-Host 'Download failed, using the kit.zip already here.' }"
 echo Getting the newest cover and posting sheet... & powershell -NoProfile -Command "foreach ($f in @('two-bosses-cover.jpg','TWO-BOSSES-POSTING.md')) { try { Invoke-WebRequest -UseBasicParsing -Uri ('https://raw.githubusercontent.com/Danielyan99/bodybrainbot-medi/claude/project-thread-uzab2f/skits/2026-12-03-two-bosses/' + $f + '?v=' + (Get-Random)) -OutFile ('%~dp0..\' + $f) } catch { Write-Host ('Could not update ' + $f) } }"
-for %%A in ("%~dp0kit.zip") do echo kit.zip size: %%~zA bytes (newest = 13934799)
+for %%A in ("%~dp0kit.zip") do echo kit.zip size: %%~zA bytes (newest = 13934800)
 echo Unpacking files... & powershell -NoProfile -Command "Expand-Archive -Force -LiteralPath '%~dp0kit.zip' -DestinationPath '%~dp0'"
 call :findblender
 echo Using: %B%
