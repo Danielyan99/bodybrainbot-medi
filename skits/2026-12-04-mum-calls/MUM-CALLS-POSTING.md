@@ -1,4 +1,4 @@
-# Sam vs Bot: Mum Called Crying. Mum Was Asleep. (Already Real #2)
+# Already Real: Mum Called Crying. Mum Was Asleep. (ep 2)
 
 **File:** mum-calls-1080x1920.mp4 (28 s, one video for all 3 apps).
 **When:** Fri 4 Dec, 21:00 Yerevan, on all 3 apps (3 h after the 18:00 skit; never the same minute).
@@ -6,7 +6,7 @@
 **Settings:** YouTube "altered content": No (cartoon). Not made for kids. TikTok AI-generated content: on. Instagram: no AI toggle on PC (Business Suite), fine for a cartoon.
 
 **YouTube title:**
-Sam vs Bot: Mum Called Crying. Mum Was Asleep. 😳
+Already Real: Mum Called Crying. Mum Was Asleep. 😳
 
 **YouTube description:**
 Sam's mum calls at night, crying, asking for money... but his real mum is asleep. The voice was a copy, and so was Sam's: his own video gave it away.
