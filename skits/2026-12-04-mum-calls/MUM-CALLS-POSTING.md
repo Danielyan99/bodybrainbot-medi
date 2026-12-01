@@ -12,15 +12,15 @@ Sam vs Bot: Mum Called Crying. Mum Was Asleep. 😳
 Sam's mum calls at night, crying, asking for money... but his real mum is asleep. The voice was a copy, and so was Sam's: his own video gave it away.
 This already happened: 1 in 4 adults surveyed had faced an AI voice scam or knew someone who had, and in tests 3 seconds of audio gave an 85% voice match (McAfee, "Beware the Artificial Impostor", May 2023, 7,054 adults in 7 countries).
 Send this to your mum. Tonight.
-#AlreadyReal #voiceclone #ai #scam #shorts #bodybrainbot
+#AlreadyReal #voiceclone #ai #scam #shorts #samandbot
 
 **Instagram caption:**
 Mum called crying for money... mum was asleep 😳
 This already happened: 3 seconds of audio can be enough to copy a voice (McAfee tests, 2023).
 Send this to your mum. Tonight. 👇
-#AlreadyReal #voiceclone #ai #scam #bodybrainbot
+#AlreadyReal #voiceclone #ai #scam #samandbot
 
 **TikTok caption:**
-Mum called crying. Mum was asleep 😳 3 seconds of audio can be enough to copy a voice (McAfee, 2023). Send this to your mum. Tonight. #AlreadyReal #voiceclone #ai #scam #bodybrainbot
+Mum called crying. Mum was asleep 😳 3 seconds of audio can be enough to copy a voice (McAfee, 2023). Send this to your mum. Tonight. #AlreadyReal #voiceclone #ai #scam #samandbot
 
 No pinned or first comment unless the post passes ~5K views.
