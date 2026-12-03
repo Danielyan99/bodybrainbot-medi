@@ -1,9 +1,9 @@
 @echo off
 title Sam & Bot - FINAL render (Free Trial Ended reel)
 cd /d "%~dp0"
-echo Getting the newest kit.zip (16 MB)... & powershell -NoProfile -Command "try { Invoke-WebRequest -UseBasicParsing -Uri ('https://raw.githubusercontent.com/Danielyan99/bodybrainbot-medi/aca248714cd8c0a8ba33c242a2658e4e27565384/skits/2026-12-05-free-trial/kit.zip?v=' + (Get-Random)) -OutFile '%~dp0kit.zip' } catch { Write-Host 'Download failed, using the kit.zip already here.' }"
-echo Getting the newest cover and posting sheet... & powershell -NoProfile -Command "foreach ($f in @('free-trial-cover.jpg','FREE-TRIAL-POSTING.md')) { try { Invoke-WebRequest -UseBasicParsing -Uri ('https://raw.githubusercontent.com/Danielyan99/bodybrainbot-medi/aca248714cd8c0a8ba33c242a2658e4e27565384/skits/2026-12-05-free-trial/' + $f + '?v=' + (Get-Random)) -OutFile ('%~dp0..\' + $f) } catch { Write-Host ('Could not update ' + $f) } }"
-for %%A in ("%~dp0kit.zip") do echo kit.zip size: %%~zA bytes (newest = 15633622)
+echo Getting the newest kit.zip (16 MB)... & powershell -NoProfile -Command "try { Invoke-WebRequest -UseBasicParsing -Uri ('https://raw.githubusercontent.com/Danielyan99/bodybrainbot-medi/45cd15aeb6027158a8fd86adff99cd35ee9309d1/skits/2026-12-05-free-trial/kit.zip?v=' + (Get-Random)) -OutFile '%~dp0kit.zip' } catch { Write-Host 'Download failed, using the kit.zip already here.' }"
+echo Getting the newest cover and posting sheet... & powershell -NoProfile -Command "foreach ($f in @('free-trial-cover.jpg','FREE-TRIAL-POSTING.md')) { try { Invoke-WebRequest -UseBasicParsing -Uri ('https://raw.githubusercontent.com/Danielyan99/bodybrainbot-medi/45cd15aeb6027158a8fd86adff99cd35ee9309d1/skits/2026-12-05-free-trial/' + $f + '?v=' + (Get-Random)) -OutFile ('%~dp0..\' + $f) } catch { Write-Host ('Could not update ' + $f) } }"
+for %%A in ("%~dp0kit.zip") do echo kit.zip size: %%~zA bytes (newest = 15635637)
 if exist "%~dp0ovl" rmdir /s /q "%~dp0ovl"
 echo Unpacking files... & powershell -NoProfile -Command "Expand-Archive -Force -LiteralPath '%~dp0kit.zip' -DestinationPath '%~dp0'"
 call :findblender
