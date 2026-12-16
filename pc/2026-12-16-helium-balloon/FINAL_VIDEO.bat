@@ -2,7 +2,7 @@
 title Sam and Bot - FINAL render (helium balloon)
 cd /d "%~dp0"
 echo Unpacking the latest files...
-copy /b /y kit.zip.part00+kit.zip.part01+kit.zip.part02+kit.zip.part03+kit.zip.part04+kit.zip.part05+kit.zip.part06+kit.zip.part07+kit.zip.part08+kit.zip.part09 kit.zip >nul
+copy /b /y kit.zip.part00+kit.zip.part01+kit.zip.part02+kit.zip.part03+kit.zip.part04+kit.zip.part05+kit.zip.part06+kit.zip.part07+kit.zip.part08+kit.zip.part09+kit.zip.part10 kit.zip >nul
 powershell -NoProfile -Command "Expand-Archive -Force -LiteralPath '%~dp0kit.zip' -DestinationPath '%~dp0'"
 call :findblender
 echo Using: %B%
